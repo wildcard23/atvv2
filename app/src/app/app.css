@@ -1,0 +1,241 @@
+/* App component styling */
+:host {
+  display: block;
+  min-height: 100vh;
+  color: #111827;
+  background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 48%, #ffffff 100%);
+}
+
+main.hero {
+  padding: 4rem 0 2rem;
+  background: radial-gradient(circle at top left, rgba(99, 102, 241, 0.18), transparent 35%),
+    radial-gradient(circle at top right, rgba(236, 72, 153, 0.18), transparent 28%);
+}
+
+.container {
+  width: min(1120px, 100% - 2rem);
+  margin: 0 auto;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6366f1;
+  margin-bottom: 1rem;
+}
+
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  line-height: 1.02;
+  letter-spacing: -0.045em;
+  max-width: 12ch;
+}
+
+.hero-copy p {
+  margin: 1.5rem 0 2rem;
+  max-width: 42rem;
+  color: #4b5563;
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.25s ease;
+  text-decoration: none;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button-primary {
+  color: #ffffff;
+  background: linear-gradient(135deg, #4f46e5 0%, #ec4899 100%);
+  box-shadow: 0 18px 50px rgba(79, 70, 229, 0.16);
+}
+
+.button-secondary {
+  color: #4b5563;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid rgba(107, 114, 128, 0.18);
+}
+
+.hero-cards {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 1.75rem;
+  border-radius: 28px;
+  box-shadow: 0 20px 70px rgba(15, 23, 42, 0.08);
+  background: linear-gradient(180deg, #ffffff 0%, rgba(255,255,255,0.94) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.hero-card {
+  display: grid;
+  gap: 1rem;
+}
+
+.card-label {
+  display: inline-flex;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  background: rgba(79, 70, 229, 0.08);
+  color: #4f46e5;
+}
+
+.accent-card {
+  background: linear-gradient(135deg, rgba(236, 72, 153, 0.08), rgba(245, 208, 254, 0.85));
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section-alt {
+  background: #f8fafc;
+}
+
+.section-heading {
+  margin-bottom: 2rem;
+}
+
+.section-heading h2 {
+  margin: 0.5rem 0 0;
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  line-height: 1.05;
+}
+
+.feature-grid,
+.speaker-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card,
+.speaker-card {
+  padding: 1.75rem;
+  border-radius: 24px;
+  background: #ffffff;
+  border: 1px solid rgba(148, 163, 184, 0.12);
+  box-shadow: 0 12px 35px rgba(15, 23, 42, 0.06);
+}
+
+.feature-card h3,
+.speaker-card h3 {
+  margin: 0 0 0.85rem;
+  font-size: 1.15rem;
+}
+
+.feature-card p,
+.speaker-card p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.8;
+}
+
+.speaker-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+.speaker-avatar {
+  width: 4rem;
+  height: 4rem;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  color: #ffffff;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.speaker-avatar-google { background: #3b82f6; }
+.speaker-avatar-violet { background: #8b5cf6; }
+.speaker-avatar-cyan { background: #06b6d4; }
+
+.footer {
+  padding: 3rem 0 4rem;
+}
+
+.footer-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.12), rgba(236, 72, 153, 0.12));
+  border-radius: 32px;
+  padding: 2.5rem;
+  border: 1px solid rgba(79, 70, 229, 0.1);
+}
+
+.footer-content h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.8rem;
+}
+
+.footer-content p {
+  margin: 0;
+  color: #475569;
+}
+
+@media (max-width: 960px) {
+  .hero-content,
+  .footer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid,
+  .speaker-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .hero {
+    padding-top: 2.5rem;
+  }
+
+  .hero-copy h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
